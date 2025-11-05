@@ -2,18 +2,18 @@
 
 A production-ready Next.js boilerplate with advanced theming, beautiful UI components, and modern best practices.
 
-## ✨ Features
+## Features
 
-- 🎨 **Advanced Theming System** - Multiple color themes with light/dark mode support
-- 🎯 **Type-Safe** - Full TypeScript support throughout
-- 🎭 **Modern Colors** - OKLCH color space for better perceptual uniformity
-- 🧩 **UI Components** - Pre-built components with Radix UI primitives
-- ♿ **Accessible** - WCAG compliant components
-- 📱 **Responsive** - Mobile-first design approach
-- ⚡ **Fast** - Optimized with Next.js 15 and Tailwind CSS v4
-- 🔧 **Developer Experience** - ESLint, Biome, TypeScript configured
+- **Advanced Theming System** - Multiple color themes with light/dark mode support
+- **Type-Safe** - Full TypeScript support throughout
+- **Modern Colors** - OKLCH color space for better perceptual uniformity
+- **UI Components** - Pre-built components with Radix UI primitives
+- **Accessible** - WCAG compliant components
+- **Responsive** - Mobile-first design approach
+- **Fast** - Optimized with Next.js 15 and Tailwind CSS v4
+- **Developer Experience** - ESLint, Biome, TypeScript configured
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -32,7 +32,7 @@ pnpm dev
 
 Open [http://localhost:3000](http://localhost:3000) to see your app.
 
-## 🎨 Theming System
+## Theming System
 
 This template includes a theming system with:
 
@@ -61,7 +61,7 @@ export function MyComponent() {
 
 For detailed theming documentation, see [THEMING.md](./THEMING.md).
 
-## 📦 Tech Stack
+## Tech Stack
 
 - **Framework**: [Next.js 15](https://nextjs.org/)
 - **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
@@ -70,7 +70,7 @@ For detailed theming documentation, see [THEMING.md](./THEMING.md).
 - **Code Quality**: [Biome](https://biomejs.dev/), [ESLint](https://eslint.org/)
 - **Fonts**: [Geist Sans & Mono](https://vercel.com/font)
 
-## 🧩 UI Components
+## UI Components
 
 Pre-built, themeable components included:
 
@@ -101,7 +101,7 @@ import { Button, Card, Badge } from "@/src/components/ui";
 </Card>
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/
@@ -142,12 +142,12 @@ pnpm format       # Check formatting
 pnpm format:fix   # Fix formatting
 ```
 
-## 🎯 Demo Pages
+## Demo Pages
 
 - **Home** (`/`) - Landing page showcasing the template
 - **Demo** (`/demo`) - Interactive theme demonstration with all components and color schemes
 
-## 🌈 Creating Custom Themes
+## Creating Custom Themes
 
 Add your own theme in `src/config/themes.ts`:
 
@@ -172,7 +172,7 @@ export const themes = {
 
 See [THEMING.md](./THEMING.md) for comprehensive theming documentation.
 
-## 📝 Best Practices
+## Best Practices
 
 1. **Use Theme Variables** - Always use CSS variables for colors (e.g., `bg-primary` instead of `bg-blue-500`)
 2. **Test Both Modes** - Check components in light and dark modes
@@ -200,7 +200,7 @@ This template works with any platform that supports Next.js:
 
 See [Next.js deployment docs](https://nextjs.org/docs/app/building-your-application/deploying) for details.
 
-## 🔧 VS Code Setup (Recommended)
+## VS Code Setup (Recommended)
 
 Install these extensions for the best development experience:
 
@@ -208,7 +208,7 @@ Install these extensions for the best development experience:
 - **TypeScript** - Enhanced TypeScript support
 - **Tailwind CSS IntelliSense** - Autocomplete for Tailwind classes
 
-## 📚 Learn More
+## Learn More
 
 - [Next.js Documentation](https://nextjs.org/docs)
 - [Tailwind CSS v4](https://tailwindcss.com/docs)
@@ -217,11 +217,11 @@ Install these extensions for the best development experience:
 - [OKLCH Color Space](https://oklch.com/)
 - [Biome Documentation](https://biomejs.dev/)
 
-## 📄 License
+## License
 
 MIT - Feel free to use this template for any project!
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
